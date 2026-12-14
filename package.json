@@ -1,0 +1,20 @@
+{
+  "name": "clerk-nextjs-webhook",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "svix": "2.11.2"
+  },
+  "devDependencies": {
+    "durablehooks": "0.0.6"
+  },
+  "scripts": {
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1",
+    "test": "npm run build && node test.js"
+  }
+}

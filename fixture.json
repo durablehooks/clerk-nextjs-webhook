@@ -1,0 +1,8 @@
+{
+  "object": "event",
+  "type": "user.created",
+  "data": {
+    "id": "user_example",
+    "object": "user"
+  }
+}
